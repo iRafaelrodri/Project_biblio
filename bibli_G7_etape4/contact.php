@@ -4,9 +4,13 @@
     <section>
         <h2>Nous contacter</h2>
 
-        <form action="merci.php" method="GET">
+        <div class="livres">
 
-            <fieldset>
-                <legend>Vos informations</legend>
+            <form action="merci.php" method="GET">
+
+                <fieldset>
+                    <legend>Vos informations</legend>
+                </fieldset>
+        </div>
 
 <?php require "footer.php"; ?>
