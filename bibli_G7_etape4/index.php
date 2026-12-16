@@ -90,7 +90,7 @@
             </div>
         </section>
         <aside>
-            <h2>Related</h2>
+            <h2>En rapport</h2>
     
             <ul>
             <li><a href="#">Coup de cœur du mois</a></li>

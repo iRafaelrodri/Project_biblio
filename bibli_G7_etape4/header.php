@@ -17,8 +17,6 @@
 
     <nav>
         <a href="/bibli_G7_etape4/index.php">Accueil</a>
-        <a href="livres">Nos livres</a>
-        <a href="categories">Catégories</a>
         <a href="/bibli_G7_etape4/contact.php">Contact</a>
 
         <input type="search" name="q" placeholder="Chercher">

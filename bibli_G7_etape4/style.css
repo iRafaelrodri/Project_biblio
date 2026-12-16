@@ -145,7 +145,32 @@ section {
     flex: 4;
     min-width: 0;
 }
+fieldset {
+    border: 2px solid #C5A34A;
+    border-radius: 15px;
+    color: #F5F0E6;
+    font-family: arial, sans-serif;
+    margin: 0 0 20px 0;
+    padding: 20px 25px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
 
+}
+.livres form {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.merci {
+    background-color: #183A2E;
+    color: #F5F0E6;
+    border: #C5A34A solid;
+    border-radius: 15px;
+    padding: 20px;
+}
 .fiche-livre {
     background-color: #183A2E;
     margin: auto;
@@ -186,7 +211,6 @@ section {
 @media (max-width: 700px) {
     main {
         flex-direction: column;
-    }
 
     section {
         flex: none;
@@ -219,4 +243,8 @@ section {
         transform: scale(1.2);
         transform-origin: center center;
     }
+
+
+
+}
 }
